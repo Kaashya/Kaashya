@@ -6,6 +6,7 @@ Tech enthusiast passionate about building impactful and responsible solutions.
 - 🎓 B.Tech CSE (AI & ML)
 - 🤖 Interested in AI/ML, Full-Stack Development, and Responsible AI
 - 🌱 Currently in my second year
+- 👨‍💻 Technical Team Core Member at CSI Student Chapter, UPES, contributing to technical initiatives and community-driven projects
 - 💡 Love building real-world software solutions
 
 ## 🛠️ Tech Stack
